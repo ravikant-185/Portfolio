@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ravikant Pandey - Frontend Developer Portfolio">
+    <meta name="keywords" content="Frontend Developer, Web Design, UI, Portfolio">
+    <meta name="author" content="Ravikant Pandey">
+    <title>Portfolio - Ravikant Pandey</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar" aria-label="Main Navigation">
+                <a href="#" class="logo">My Portfolio</a>
+                <ul>
+                    <li class="active"><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="mobile-menu" class="menu-toggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-info">
+            <h1>Ravikant Pandey</h1>
+            <h2>Frontend Developer & UI Designer</h2>
+            <p>
+                I create modern and responsive web and mobile designs that provide a
+                seamless user experience.
+            </p>
+
+            <div class="btn-sci">
+                <!-- CV Download Button -->
+                <a href="image/Ravikant-Pandey.pdf" class="btn" download="Ravikant_Pandey_CV.pdf">Download CV</a>
+
+                <!-- Social Icons -->
+                <div class="sci">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+                    <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i
+                            class="bx bxl-linkedin"></i></a>
+                    <a href="https://www.naukri.com" target="_blank" aria-label="Naukri"><i
+                            class="bx bx-briefcase"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="image/Ravikant.png" alt="Ravikant Pandey Portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="about-img">
+                    <div class="img-box">
+                        <div class="img-item">
+                            <img src="image/Ravikant.png" alt="Ravikant Pandey">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I am a passionate UI Designer and Front-End Developer with experience in creating modern,
+                        responsive, and user-friendly web applications.</p>
+                    <ul>
+                        <li>🎓 Education: BCA, Asian International University</li>
+                        <li>💼 Experience: Frontend Developer & UI Designer</li>
+                        <li>🛠 Tools: VS Code, Figma, Git, Photoshop</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML5</h3>
+                <div class="progress">
+                    <div data-width="95%">95%</div>
+                </div>
+            </div>
+            <div class="skill">
+                <h3>CSS3</h3>
+                <div class="progress">
+                    <div data-width="90%">90%</div>
+                </div>
+            </div>
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <div class="progress">
+                    <div data-width="85%">85%</div>
+                </div>
+            </div>
+            <div class="skill">
+                <h3>React.js</h3>
+                <div class="progress">
+                    <div data-width="60%">60%</div>
+                </div>
+            </div>
+            <div class="skill">
+                <h3>Bootstrap</h3>
+                <div class="progress">
+                    <div data-width="85%">85%</div>
+                </div>
+            </div>
+            <div class="skill">
+                <h3>Git & GitHub</h3>
+                <div class="progress">
+                    <div data-width="90%">90%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>My Services</h2>
+        <div class="container grid">
+            <div class="service-box">
+                <i class="fas fa-code" aria-hidden="true"></i>
+                <h3>Web Development</h3>
+                <p>Building responsive and dynamic websites using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="service-box">
+                <i class="fas fa-paint-brush" aria-hidden="true"></i>
+                <h3>UI/UX Design</h3>
+                <p>Designing user interfaces with a focus on user experience and accessibility.</p>
+            </div>
+            <div class="service-box">
+                <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                <h3>Mobile App Design</h3>
+                <p>Creating websites that look great on all devices, from desktop to mobile.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <h2>My Portfolio</h2>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="active" data-category="all">All</button>
+                <button data-category="javascript">JavaScript</button>
+                <button data-category="bootstrap">Bootstrap</button>
+                <button data-category="react">React</button>
+            </div>
+
+            <!-- Portfolio Items Grid -->
+            <div class="portfolio-grid">
+                <!-- JavaScript Projects -->
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/covid.png" alt="Covid-19 Tracker Project Screenshot">
+                    <h3>Covid-19 Tracker</h3>
+                    <p>Real-time COVID-19 statistics tracker using HTML, CSS & JavaScript. Shows country-wise data and
+                        trends.</p>
+                    <a href="https://ravikant-185.github.io/Covid-19/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/musicology.png" alt="Musicology Project Screenshot">
+                    <h3>Musicology</h3>
+                    <p>A music-themed website built with HTML, CSS & JavaScript. Includes audio previews and interactive
+                        features.</p>
+                    <a href="https://ravikant-185.github.io/Musicology/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/Reelapp.png" alt="Reel App Screenshot">
+                    <h3>Reel-App</h3>
+                    <p>A social media-style web app for sharing short videos. Responsive design with interactive
+                        features.</p>
+                    <a href="https://ravikant-185.github.io/Reel-App/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/john.png" alt="John Project Screenshot">
+                    <h3>John</h3>
+                    <p>A portfolio-style website built with HTML, CSS & JavaScript, showcasing projects and personal
+                        info.</p>
+                    <a href="https://ravikant-185.github.io/john/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/calendar.png" alt="Calendar App Project Screenshot">
+                    <h3>Calendar</h3>
+                    <p>Interactive calendar application built using JavaScript. Users can add, edit, and view events.
+                    </p>
+                    <a href="https://ravikant-185.github.io/Calender/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/calculator.png" alt="Calculator Project Screenshot">
+                    <h3>Calculator</h3>
+                    <p>A functional calculator app built with React.js and JavaScript. Performs all basic arithmetic
+                        operations.</p>
+                    <a href="https://ravikant-185.github.io/calculators/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/clock.png" alt="Clock Project Screenshot">
+                    <h3>Clock</h3>
+                    <p>Digital clock web app using JavaScript. Displays current time with live updates.</p>
+                    <a href="https://ravikant-185.github.io/Clock/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="javascript">
+                    <img src="image/weather.png" alt="Weather App Project Screenshot">
+                    <h3>Weather App</h3>
+                    <p>Displays real-time weather information using JavaScript & API integration. Responsive and
+                        user-friendly.</p>
+                    <a href="https://ravikant-185.github.io/Weather-App/" target="_blank">Live Demo</a>
+                </div>
+
+                <!-- Bootstrap Projects -->
+                <div class="portfolio-item show" data-category="bootstrap">
+                    <img src="image/foodles.png" alt="Bootstrap Project Screenshot">
+                    <h3>Bootstrap Website</h3>
+                    <p>Responsive website built using Bootstrap framework. Demonstrates grid layout and components.</p>
+                    <a href="https://ravikant-185.github.io/Bootstrap/" target="_blank" rel="noopener noreferrer">Live
+                        Demo</a>
+                </div>
+
+                <!-- React Projects -->
+                <div class="portfolio-item show" data-category="react">
+                    <img src="image/Recipe.png" alt="React Recipe App Screenshot">
+                    <h3>Recipe App</h3>
+                    <p>A recipe-finding app using React.js. Users can search for recipes and view details interactively.
+                    </p>
+                    <a href="https://ravikant-185.github.io/Recipe-App-React/" target="_blank"
+                        rel="noopener noreferrer">Live Demo</a>
+                </div>
+
+                <div class="portfolio-item show" data-category="react">
+                    <img src="image/calculator-r.png" alt="React Calculator Project Screenshot">
+                    <h3>React Calculator</h3>
+                    <p>A calculator project built using React.js. Supports real-time calculations with a clean UI.</p>
+                    <a href="https://ravikant-185.github.io/React-Calculator/" target="_blank"
+                        rel="noopener noreferrer">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial">
+                    <p>"Ravikant is a talented frontend developer. Highly recommend!"</p>
+                    <h4>- John Doe</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Amazing UI/UX skills. Delivered our project on time."</p>
+                    <h4>- Jane Smith</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Very professional and creative developer. Loved working with him."</p>
+                    <h4>- Client XYZ</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+
+            <!-- Contact Form -->
+            <form action="https://formspree.io/f/your-form-id" method="POST" id="contact-form">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <p><strong>Email:</strong> ravikant@example.com</p>
+                <p><strong>Phone:</strong> +91-1234567890</p>
+                <div class="social-icons">
+                    <a href="https://github.com/ravikant-185" target="_blank" aria-label="GitHub"><i
+                            class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/in/your-linkedin" target="_blank" aria-label="LinkedIn"><i
+                            class='bx bxl-linkedin'></i></a>
+                    <a href="https://twitter.com/your-twitter" target="_blank" aria-label="Twitter"><i
+                            class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-placeholder">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.5078129328!2d77.06889937499999!3d28.527280299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce31d9a9d1c1d%3A0x2bf34bdf8f24d5a9!2sDelhi!5e0!3m2!1sen!2sin!4v1700000000000"
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Ravikant Pandey. All rights reserved.</p>
+    </footer>
+    <!-- Scroll to Top Button -->
+    <button id="backToTop" title="Go to top">⬆</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
