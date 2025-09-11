@@ -20,16 +20,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("mobile-menu");
   const navList = document.querySelector(".navbar ul");
 
-  menuToggle.addEventListener("click", () => {
-    navList.classList.toggle("active");
-  });
-
-  // Close menu on link click
-  document.querySelectorAll(".navbar ul li a").forEach(link => {
-    link.addEventListener("click", () => {
-      navList.classList.remove("active");
+  if (menuToggle && navList) {
+    menuToggle.addEventListener("click", () => {
+      navList.classList.toggle("active");
     });
-  });
+
+    // Close menu on link click
+    navList.querySelectorAll("li a").forEach(link => {
+      link.addEventListener("click", () => {
+        navList.classList.remove("active");
+      });
+    });
+  }
 
   /* ================= Testimonial Slider ================= */
   const slides = document.querySelectorAll(".testimonial");
@@ -37,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function showNextSlide() {
     currentIndex = (currentIndex + 1) % slides.length;
-    slides.forEach((slide) => {
+    slides.forEach((slide, index) => {
       slide.style.transform = `translateX(-${currentIndex * 100}%)`;
     });
   }
@@ -58,43 +60,36 @@ document.addEventListener("DOMContentLoaded", () => {
       const category = button.dataset.category;
 
       portfolioItems.forEach(item => {
-        if (category === "all" || item.dataset.category === category) {
-          item.classList.add("show");
-        } else {
-          item.classList.remove("show");
-        }
+        item.classList.toggle(
+          "show",
+          category === "all" || item.dataset.category === category
+        );
       });
     });
   });
 
-  /* ================= Skills Progress Animation ================= */
-  const progressBars = document.querySelectorAll(".progress div");
+  /* ================= Skills (with animated counter) ================= */
+  const bars = document.querySelectorAll(".progress > div");
 
-  function showProgress() {
-    progressBars.forEach(bar => {
-      const width = bar.getAttribute("data-width");
-      bar.style.width = width;
-    });
-  }
+  bars.forEach(bar => {
+    const target = parseInt(bar.getAttribute("data-width"));
+    bar.style.setProperty("--w", "0%");
+    bar.textContent = "0%";
 
-  function hideProgress() {
-    progressBars.forEach(bar => {
-      bar.style.width = 0;
-    });
-  }
+    setTimeout(() => {
+      bar.style.setProperty("--w", target + "%");
 
-  const section = document.querySelector("#skills");
-  if (section) {
-    const observer = new IntersectionObserver(entries => {
-      if (entries[0].isIntersecting) {
-        showProgress();
-      } else {
-        hideProgress();
-      }
-    }, { threshold: 0.5 });
-
-    observer.observe(section);
-  }
+      let count = 0;
+      const interval = setInterval(() => {
+        if (count >= target) {
+          clearInterval(interval);
+        } else {
+          count++;
+          bar.textContent = count + "%";
+        }
+      }, 20); // speed control (20ms → ~2s for 100%)
+    }, 300);
+  });
 
   /* ================= Contact Form ================= */
   const form = document.getElementById("contact-form");
@@ -111,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const response = await fetch(form.action, {
           method: form.method,
           body: formData,
-          headers: { 'Accept': 'application/json' }
+          headers: { "Accept": "application/json" }
         });
 
         if (response.ok) {
@@ -132,25 +127,21 @@ document.addEventListener("DOMContentLoaded", () => {
       form.appendChild(status);
     });
   }
-});
 
+  /* ================= Back to Top Button ================= */
+  const backToTop = document.getElementById("backToTop");
 
-// Get the button
-const backToTop = document.getElementById("backToTop");
+  if (backToTop) {
+    window.addEventListener("scroll", () => {
+      backToTop.style.display =
+        window.scrollY > 200 ? "block" : "none";
+    });
 
-// Show button after scrolling 200px
-window.onscroll = function () {
-  if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
-    backToTop.style.display = "block";
-  } else {
-    backToTop.style.display = "none";
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
   }
-};
-
-// Scroll to top smoothly
-backToTop.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
 });

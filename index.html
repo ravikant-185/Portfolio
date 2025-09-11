@@ -4,10 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ravikant Pandey - Frontend Developer Portfolio">
     <meta name="keywords" content="Frontend Developer, Web Design, UI, Portfolio">
-    <meta name="author" content="Ravikant Pandey">
-    <title>Portfolio - Ravikant Pandey</title>
+    <title>Portfolio</title>
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -38,8 +36,12 @@
     <!-- Home Section -->
     <section class="home" id="home">
         <div class="home-info">
-            <h1>Ravikant Pandey</h1>
-            <h2>Frontend Developer & UI Designer</h2>
+            <div class="intro-text">
+                <h1><span>Hello, I'm</span></h1>
+                <h2>Ravikant Pandey</h2>
+                <h3>Frontend Developer & UI Designer</h3>
+            </div>
+
             <p>
                 I create modern and responsive web and mobile designs that provide a
                 seamless user experience.
@@ -47,26 +49,35 @@
 
             <div class="btn-sci">
                 <!-- CV Download Button -->
-                <a href="image/Ravikant-Pandey.pdf" class="btn" download="Ravikant_Pandey_CV.pdf">Download CV</a>
+                <a href="image/Ravikant-Pandey.pdf" class="btn" download="Ravikant_Pandey_CV.pdf">
+                    Download CV
+                </a>
 
                 <!-- Social Icons -->
                 <div class="sci">
-                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-                    <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i
-                            class="bx bxl-linkedin"></i></a>
-                    <a href="https://www.naukri.com" target="_blank" aria-label="Naukri"><i
-                            class="bx bx-briefcase"></i></a>
+                    <a href="https://github.com" target="_blank" aria-label="GitHub" title="GitHub">
+                        <i class="bx bxl-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/feed/" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="bx bxl-linkedin"></i>
+                    </a>
+                    <a href="https://www.naukri.com/mnjuser/homepage" target="_blank" aria-label="Naukri"
+                        title="Naukri Profile">
+                        <i class="bx bx-briefcase"></i>
+                    </a>
                 </div>
             </div>
         </div>
+
         <div class="home-img">
             <div class="img-box">
                 <div class="img-item">
-                    <img src="image/Ravikant.png" alt="Ravikant Pandey Portrait">
+                    <img src="image/Ravikant.png" alt="Portrait of Ravikant Pandey" loading="lazy">
                 </div>
             </div>
         </div>
     </section>
+
 
     <!-- About Section -->
     <section id="about">
@@ -95,47 +106,59 @@
 
     <!-- Skills Section -->
     <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills-container">
-            <div class="skill">
-                <h3>HTML5</h3>
-                <div class="progress">
-                    <div data-width="95%">95%</div>
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <!-- LEFT: Skills -->
+            <div class="skills-card">
+                <div class="skills-list">
+                    <div class="skill">
+                        <h3>HTML5</h3>
+                        <div class="progress">
+                            <div data-width="90%">90%</div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h3>CSS3</h3>
+                        <div class="progress">
+                            <div data-width="90%">90%</div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h3>JavaScript</h3>
+                        <div class="progress">
+                            <div data-width="70%">70%</div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h3>React.js</h3>
+                        <div class="progress">
+                            <div data-width="50%">50%</div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h3>Bootstrap</h3>
+                        <div class="progress">
+                            <div data-width="75%">75%</div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h3>Git & GitHub</h3>
+                        <div class="progress">
+                            <div data-width="90%">90%</div>
+                        </div>
+                    </div>
                 </div>
+                <p class="note">Tip: numbers are just for demo; edit <code>data-width</code> and the text inside the
+                    bar.</p>
             </div>
-            <div class="skill">
-                <h3>CSS3</h3>
-                <div class="progress">
-                    <div data-width="90%">90%</div>
+            <!-- RIGHT: Image -->
+            <aside class="image-card">
+                <div class="image-wrap">
+                    <img src="image/Skille.png" alt="Frontend coding image" />
                 </div>
-            </div>
-            <div class="skill">
-                <h3>JavaScript</h3>
-                <div class="progress">
-                    <div data-width="85%">85%</div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>React.js</h3>
-                <div class="progress">
-                    <div data-width="60%">60%</div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>Bootstrap</h3>
-                <div class="progress">
-                    <div data-width="85%">85%</div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>Git & GitHub</h3>
-                <div class="progress">
-                    <div data-width="90%">90%</div>
-                </div>
-            </div>
+            </aside>
         </div>
     </section>
-
     <!-- Services Section -->
     <section class="services" id="services">
         <h2>My Services</h2>
