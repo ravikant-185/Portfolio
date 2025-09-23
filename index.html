@@ -1,381 +1,682 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Frontend Developer, Web Design, UI, Portfolio">
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Keywords -->
+    <meta
+      name="keywords"
+      content="Ravikant Pandey, Frontend Developer, Web Design, UI Designer, Portfolio, React Developer, JavaScript Developer"
+    />
+
+    <!-- SEO Description -->
+    <meta
+      name="description"
+      content="Portfolio of Ravikant Pandey - Frontend Developer & UI Designer. Showcasing modern, responsive, and user-friendly web projects and services."
+    />
+
+    <!-- Author -->
+    <meta name="author" content="Ravikant Pandey" />
+
+    <!-- Open Graph for Social Media -->
+    <meta
+      property="og:title"
+      content="Ravikant Pandey | Frontend Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Showcasing skills, projects, and services in frontend development and UI design."
+    />
+    <meta property="og:image" content="image/Ravikant.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-portfolio-link.com" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ravikant Pandey | Frontend Developer Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Frontend Developer & UI Designer showcasing projects and skills."
+    />
+    <meta name="twitter:image" content="image/Ravikant.png" />
+
+    <!-- Favicon (already added by you) -->
+    <link rel="icon" href="image/favicon.ico" type="image/x-icon" />
+
     <title>Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
+    <link rel="stylesheet" href="css/styles.css" />
 
-<body>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Boxicons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
     <!-- Header -->
-    <header>
-        <div class="container">
-            <nav class="navbar" aria-label="Main Navigation">
-                <a href="#" class="logo">My Portfolio</a>
-                <ul>
-                    <li class="active"><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#testimonials">Testimonials</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <button id="mobile-menu" class="menu-toggle" aria-label="Toggle Menu">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </nav>
-        </div>
+    <header class="sticky top-0 z-50 bg-white dark:bg-gray-800 shadow">
+      <div
+        class="container mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <a href="#" class="text-xl font-bold text-gray-800 dark:text-white"
+          >My Portfolio</a
+        >
+
+        <!-- Navbar -->
+        <ul
+          id="nav-links"
+          class="hidden flex-col items-center space-y-4 md:flex md:flex-row md:space-y-0 md:space-x-6 absolute md:static top-16 left-0 w-full md:w-auto bg-white dark:bg-gray-800 md:bg-transparent shadow md:shadow-none p-6 md:p-0 transition-all text-center"
+        >
+          <li>
+            <a
+              href="#home"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="#skills"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Skills</a
+            >
+          </li>
+          <li>
+            <a
+              href="#services"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a
+              href="#portfolio"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a
+              href="#testimonials"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Testimonials</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="text-gray-700 dark:text-gray-200 hover:text-blue-500 transition-colors duration-300"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu"
+          class="md:hidden text-2xl text-gray-800 dark:text-white"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Dark Mode Toggle -->
+        <label class="ml-4 flex items-center cursor-pointer">
+          <input type="checkbox" id="dark-mode-toggle" class="hidden" />
+          <span
+            class="w-10 h-5 bg-gray-300 dark:bg-gray-600 rounded-full relative"
+          >
+            <span
+              class="dot absolute left-1 top-1 w-3 h-3 bg-white rounded-full transition"
+            ></span>
+          </span>
+        </label>
+
+        <!-- Overlay -->
+        <div
+          id="dark-overlay"
+          class="fixed top-0 left-0 w-full h-full bg-black opacity-0 pointer-events-none transition-opacity duration-500 z-40"
+        ></div>
+      </div>
     </header>
-
     <!-- Home Section -->
-    <section class="home" id="home">
-        <div class="home-info">
-            <div class="intro-text">
-                <h1><span>Hello, I'm</span></h1>
-                <h2>Ravikant Pandey</h2>
-                <h3>Frontend Developer & UI Designer</h3>
-            </div>
+    <section
+      id="home"
+      class="flex flex-col-reverse md:flex-row items-center justify-between min-h-screen py-16 px-6 md:px-12 bg-gray-900 text-white gap-10"
+    >
+      <!-- Text Section -->
+      <div class="flex-1 text-center md:text-left space-y-4">
+        <h1 class="text-3xl md:text-4xl font-bold">Hello, I'm</h1>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-yellow-400">
+          Ravikant Pandey
+        </h2>
+        <h3 class="text-3xl font-bold flex flex-wrap text-green-400">
+          <span class="inline-block animate-bounce delay-100">F</span>
+          <span class="inline-block animate-bounce delay-150">r</span>
+          <span class="inline-block animate-bounce delay-200">o</span>
+          <span class="inline-block animate-bounce delay-250">n</span>
+          <span class="inline-block animate-bounce delay-300">t</span>
+          <span class="inline-block animate-bounce delay-350">e</span>
+          <span class="inline-block animate-bounce delay-400">n</span>
+          <span class="inline-block animate-bounce delay-450">d</span>
+          <span class="inline-block animate-bounce delay-500"> </span>
+          <span class="inline-block animate-bounce delay-550">D</span>
+          <span class="inline-block animate-bounce delay-600">e</span>
+          <span class="inline-block animate-bounce delay-650">v</span>
+          <span class="inline-block animate-bounce delay-700">e</span>
+          <span class="inline-block animate-bounce delay-750">l</span>
+          <span class="inline-block animate-bounce delay-800">o</span>
+          <span class="inline-block animate-bounce delay-850">p</span>
+          <span class="inline-block animate-bounce delay-900">e</span>
+          <span class="inline-block animate-bounce delay-950">r</span>
+        </h3>
 
-            <p>
-                I create modern and responsive web and mobile designs that provide a
-                seamless user experience.
-            </p>
+        <p class="max-w-lg mx-auto md:mx-0 text-white leading-relaxed">
+          I create modern and responsive web and mobile designs that provide a
+          seamless user experience.
+        </p>
 
-            <div class="btn-sci">
-                <!-- CV Download Button -->
-                <a href="image/Ravikant-Pandey.pdf" class="btn" download="Ravikant_Pandey_CV.pdf">
-                    Download CV
-                </a>
+        <div
+          class="flex flex-col sm:flex-row items-center sm:items-start gap-4 mt-6"
+        >
+          <!-- CV Button -->
+          <a
+            href="image/Ravikant-Pandey.pdf"
+            download="Ravikant_Pandey_CV.pdf"
+            class="px-6 py-3 rounded-full bg-green-400 text-gray-900 font-semibold shadow-lg hover:bg-gradient-to-r hover:from-green-400 hover:to-green-600 hover:scale-105 transition-all duration-300"
+          >
+            Download CV
+          </a>
 
-                <!-- Social Icons -->
-                <div class="sci">
-                    <a href="https://github.com" target="_blank" aria-label="GitHub" title="GitHub">
-                        <i class="bx bxl-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/feed/" target="_blank" aria-label="LinkedIn" title="LinkedIn">
-                        <i class="bx bxl-linkedin"></i>
-                    </a>
-                    <a href="https://www.naukri.com/mnjuser/homepage" target="_blank" aria-label="Naukri"
-                        title="Naukri Profile">
-                        <i class="bx bx-briefcase"></i>
-                    </a>
-                </div>
-            </div>
+          <!-- Social Icons -->
+          <div class="flex space-x-5 text-3xl">
+            <a
+              href="https://github.com"
+              target="_blank"
+              aria-label="GitHub"
+              class="text-green-400 hover:text-white transition-colors duration-300"
+            >
+              <i class="bx bxl-github"></i>
+            </a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              aria-label="LinkedIn"
+              class="text-green-400 hover:text-blue-500 transition-colors duration-300"
+            >
+              <i class="bx bxl-linkedin"></i>
+            </a>
+            <a
+              href="https://naukri.com"
+              target="_blank"
+              aria-label="Naukri"
+              class="text-green-400 hover:text-green-600 transition-colors duration-300"
+            >
+              <i class="bx bx-briefcase"></i>
+            </a>
+          </div>
         </div>
+      </div>
 
-        <div class="home-img">
-            <div class="img-box">
-                <div class="img-item">
-                    <img src="image/Ravikant.png" alt="Portrait of Ravikant Pandey" loading="lazy">
-                </div>
-            </div>
-        </div>
+      <!-- Image Section -->
+      <div
+        class="flex-1 flex justify-center md:justify-center mt-6 md:mt-12 mb-8 md:mb-0 relative group"
+      >
+        <!-- Background Glow -->
+        <div
+          class="absolute -inset-2 rounded-full bg-gradient-to-r from-green-400 via-yellow-400 to-green-500 blur-3xl opacity-30 transition-opacity duration-500 group-hover:opacity-50 z-[-1]"
+        ></div>
+
+        <!-- Portrait -->
+        <img
+          src="image/Ravikant.png"
+          alt="Portrait of Ravikant Pandey"
+          class="relative w-56 h-56 md:w-64 md:h-64 object-cover rounded-full border-4 border-gray-900 shadow-2xl transform transition duration-500 hover:scale-105 hover:rotate-1"
+        />
+      </div>
     </section>
 
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="about-img">
-                    <div class="img-box">
-                        <div class="img-item">
-                            <img src="image/Ravikant.png" alt="Ravikant Pandey">
-                        </div>
-                    </div>
-                </div>
-                <div class="about-text">
-                    <h2>About Me</h2>
-                    <p>I am a passionate UI Designer and Front-End Developer with experience in creating modern,
-                        responsive, and user-friendly web applications.</p>
-                    <ul>
-                        <li>🎓 Education: BCA, Asian International University</li>
-                        <li>💼 Experience: Frontend Developer & UI Designer</li>
-                        <li>🛠 Tools: VS Code, Figma, Git, Photoshop</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <!-- About -->
+    <section id="about" class="container mx-auto py-16 px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4">About Me</h2>
+        <p class="mb-4">
+          I am a passionate UI Designer and Front-End Developer with experience
+          in creating modern, responsive, and user-friendly web applications.
+        </p>
+        <ul class="space-y-2">
+          <li
+            class="inline-flex flex-wrap bg-gray-100 text-gray-800 px-2 py-1 rounded-lg shadow-sm hover:bg-indigo-100 hover:text-indigo-800 hover:-translate-y-1 transition-transform transition-colors duration-200"
+          >
+            🎓 Education: BCA, Asian International University
+          </li>
+          <li
+            class="inline-flex flex-wrap bg-gray-100 text-gray-800 px-2 py-1 rounded-lg shadow-sm hover:bg-indigo-100 hover:text-indigo-800 hover:-translate-y-1 transition-transform transition-colors duration-200"
+          >
+            💼 Experience: Frontend Developer & UI Designer
+          </li>
+          <li
+            class="inline-flex flex-wrap bg-gray-100 text-gray-800 px-2 py-1 rounded-lg shadow-sm hover:bg-indigo-100 hover:text-indigo-800 hover:-translate-y-1 transition-transform transition-colors duration-200"
+          >
+            🛠 Tools: VS Code, Figma, Git, Photoshop
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2 class="section-title">My Skills</h2>
-        <div class="skills-grid">
-            <!-- LEFT: Skills -->
-            <div class="skills-card">
-                <div class="skills-list">
-                    <div class="skill">
-                        <h3>HTML5</h3>
-                        <div class="progress">
-                            <div data-width="90%">90%</div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>CSS3</h3>
-                        <div class="progress">
-                            <div data-width="90%">90%</div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>JavaScript</h3>
-                        <div class="progress">
-                            <div data-width="70%">70%</div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>React.js</h3>
-                        <div class="progress">
-                            <div data-width="50%">50%</div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>Bootstrap</h3>
-                        <div class="progress">
-                            <div data-width="75%">75%</div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>Git & GitHub</h3>
-                        <div class="progress">
-                            <div data-width="90%">90%</div>
-                        </div>
-                    </div>
-                </div>
-                <p class="note">Tip: numbers are just for demo; edit <code>data-width</code> and the text inside the
-                    bar.</p>
+    <!-- Skills -->
+    <section id="skills" class="bg-gray-100 dark:bg-gray-800 py-16 px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">My Skills</h2>
+      <div class="grid md:grid-cols-2 gap-8 container mx-auto">
+        <!-- Skills Progress Bars -->
+        <div class="space-y-6">
+          <!-- Skill Item -->
+          <div>
+            <h3 class="font-semibold">HTML5</h3>
+            <div class="w-full bg-gray-300 h-3 rounded-full">
+              <div class="bg-blue-500 h-3 rounded-full w-[90%]"></div>
             </div>
-            <!-- RIGHT: Image -->
-            <aside class="image-card">
-                <div class="image-wrap">
-                    <img src="image/Skille.png" alt="Frontend coding image" />
-                </div>
-            </aside>
+          </div>
+          <div>
+            <h3 class="font-semibold">CSS3</h3>
+            <div class="w-full bg-gray-300 h-3 rounded-full">
+              <div class="bg-blue-500 h-3 rounded-full w-[90%]"></div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-semibold">JavaScript</h3>
+            <div class="w-full bg-gray-300 h-3 rounded-full">
+              <div class="bg-blue-500 h-3 rounded-full w-[70%]"></div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-semibold">React.js</h3>
+            <div class="w-full bg-gray-300 h-3 rounded-full">
+              <div class="bg-blue-500 h-3 rounded-full w-[50%]"></div>
+            </div>
+          </div>
         </div>
+
+        <!-- Image -->
+        <div class="flex justify-center items-center mt-8">
+          <img
+            src="image/Skille.png"
+            alt="Frontend coding image"
+            class="rounded-lg shadow-lg w-full h-[200px] object-cover"
+          />
+        </div>
+      </div>
     </section>
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <h2>My Services</h2>
-        <div class="container grid">
-            <div class="service-box">
-                <i class="fas fa-code" aria-hidden="true"></i>
-                <h3>Web Development</h3>
-                <p>Building responsive and dynamic websites using HTML, CSS, and JavaScript.</p>
-            </div>
-            <div class="service-box">
-                <i class="fas fa-paint-brush" aria-hidden="true"></i>
-                <h3>UI/UX Design</h3>
-                <p>Designing user interfaces with a focus on user experience and accessibility.</p>
-            </div>
-            <div class="service-box">
-                <i class="fas fa-mobile-alt" aria-hidden="true"></i>
-                <h3>Mobile App Design</h3>
-                <p>Creating websites that look great on all devices, from desktop to mobile.</p>
-            </div>
+
+    <!-- Services -->
+    <section id="services" class="py-16 px-6 container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">My Services</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div class="p-6 shadow rounded-lg bg-white dark:bg-gray-700">
+          <i class="fas fa-code text-3xl text-blue-500 mb-4"></i>
+          <h3 class="font-bold">Web Development</h3>
+          <p>
+            Building responsive and dynamic websites using HTML, CSS, and
+            JavaScript.
+          </p>
         </div>
+        <div class="p-6 shadow rounded-lg bg-white dark:bg-gray-700">
+          <i class="fas fa-paint-brush text-3xl text-blue-500 mb-4"></i>
+          <h3 class="font-bold">UI/UX Design</h3>
+          <p>
+            Designing user interfaces with a focus on user experience and
+            accessibility.
+          </p>
+        </div>
+        <div class="p-6 shadow rounded-lg bg-white dark:bg-gray-700">
+          <i class="fas fa-mobile-alt text-3xl text-blue-500 mb-4"></i>
+          <h3 class="font-bold">Mobile App Design</h3>
+          <p>
+            Creating websites that look great on all devices, from desktop to
+            mobile.
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- Portfolio Section -->
-    <section id="portfolio">
-        <div class="container">
-            <h2>My Portfolio</h2>
+    <section id="portfolio" class="py-16 px-6 bg-gray-100 dark:bg-gray-900">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-10">My Portfolio</h2>
 
-            <!-- Filter Buttons -->
-            <div class="filter-buttons">
-                <button class="active" data-category="all">All</button>
-                <button data-category="javascript">JavaScript</button>
-                <button data-category="bootstrap">Bootstrap</button>
-                <button data-category="react">React</button>
-            </div>
-
-            <!-- Portfolio Items Grid -->
-            <div class="portfolio-grid">
-                <!-- JavaScript Projects -->
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/covid.png" alt="Covid-19 Tracker Project Screenshot">
-                    <h3>Covid-19 Tracker</h3>
-                    <p>Real-time COVID-19 statistics tracker using HTML, CSS & JavaScript. Shows country-wise data and
-                        trends.</p>
-                    <a href="https://ravikant-185.github.io/Covid-19/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/musicology.png" alt="Musicology Project Screenshot">
-                    <h3>Musicology</h3>
-                    <p>A music-themed website built with HTML, CSS & JavaScript. Includes audio previews and interactive
-                        features.</p>
-                    <a href="https://ravikant-185.github.io/Musicology/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/Reelapp.png" alt="Reel App Screenshot">
-                    <h3>Reel-App</h3>
-                    <p>A social media-style web app for sharing short videos. Responsive design with interactive
-                        features.</p>
-                    <a href="https://ravikant-185.github.io/Reel-App/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/john.png" alt="John Project Screenshot">
-                    <h3>John</h3>
-                    <p>A portfolio-style website built with HTML, CSS & JavaScript, showcasing projects and personal
-                        info.</p>
-                    <a href="https://ravikant-185.github.io/john/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/calendar.png" alt="Calendar App Project Screenshot">
-                    <h3>Calendar</h3>
-                    <p>Interactive calendar application built using JavaScript. Users can add, edit, and view events.
-                    </p>
-                    <a href="https://ravikant-185.github.io/Calender/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/calculator.png" alt="Calculator Project Screenshot">
-                    <h3>Calculator</h3>
-                    <p>A functional calculator app built with React.js and JavaScript. Performs all basic arithmetic
-                        operations.</p>
-                    <a href="https://ravikant-185.github.io/calculators/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/clock.png" alt="Clock Project Screenshot">
-                    <h3>Clock</h3>
-                    <p>Digital clock web app using JavaScript. Displays current time with live updates.</p>
-                    <a href="https://ravikant-185.github.io/Clock/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="javascript">
-                    <img src="image/weather.png" alt="Weather App Project Screenshot">
-                    <h3>Weather App</h3>
-                    <p>Displays real-time weather information using JavaScript & API integration. Responsive and
-                        user-friendly.</p>
-                    <a href="https://ravikant-185.github.io/Weather-App/" target="_blank">Live Demo</a>
-                </div>
-
-                <!-- Bootstrap Projects -->
-                <div class="portfolio-item show" data-category="bootstrap">
-                    <img src="image/foodles.png" alt="Bootstrap Project Screenshot">
-                    <h3>Bootstrap Website</h3>
-                    <p>Responsive website built using Bootstrap framework. Demonstrates grid layout and components.</p>
-                    <a href="https://ravikant-185.github.io/Bootstrap/" target="_blank" rel="noopener noreferrer">Live
-                        Demo</a>
-                </div>
-
-                <!-- React Projects -->
-                <div class="portfolio-item show" data-category="react">
-                    <img src="image/Recipe.png" alt="React Recipe App Screenshot">
-                    <h3>Recipe App</h3>
-                    <p>A recipe-finding app using React.js. Users can search for recipes and view details interactively.
-                    </p>
-                    <a href="https://ravikant-185.github.io/Recipe-App-React/" target="_blank"
-                        rel="noopener noreferrer">Live Demo</a>
-                </div>
-
-                <div class="portfolio-item show" data-category="react">
-                    <img src="image/calculator-r.png" alt="React Calculator Project Screenshot">
-                    <h3>React Calculator</h3>
-                    <p>A calculator project built using React.js. Supports real-time calculations with a clean UI.</p>
-                    <a href="https://ravikant-185.github.io/React-Calculator/" target="_blank"
-                        rel="noopener noreferrer">Live Demo</a>
-                </div>
-            </div>
+        <!-- Filter Buttons -->
+        <div class="flex justify-center flex-wrap gap-4 mb-10">
+          <button
+            class="px-4 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 active"
+            data-category="all"
+          >
+            All
+          </button>
+          <button
+            class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-gray-300 dark:hover:bg-gray-600"
+            data-category="javascript"
+          >
+            JavaScript
+          </button>
+          <button
+            class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-gray-300 dark:hover:bg-gray-600"
+            data-category="bootstrap"
+          >
+            Bootstrap
+          </button>
+          <button
+            class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-gray-300 dark:hover:bg-gray-600"
+            data-category="react"
+          >
+            React
+          </button>
         </div>
+
+        <!-- Portfolio Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Item -->
+          <div
+            class="portfolio-item show bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+            data-category="javascript"
+          >
+            <img
+              src="image/covid.png"
+              alt="Covid-19 Tracker Project Screenshot"
+              class="rounded-t-lg w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Covid-19 Tracker</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                Real-time COVID-19 statistics tracker using HTML, CSS &
+                JavaScript.
+              </p>
+              <a
+                href="https://ravikant-185.github.io/Covid-19/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-500 hover:underline"
+              >
+                Live Demo →
+              </a>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div
+            class="portfolio-item show bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+            data-category="javascript"
+          >
+            <img
+              src="image/musicology.png"
+              alt="Musicology Project Screenshot"
+              class="rounded-t-lg w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Musicology</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                A music-themed website with audio previews and interactive
+                features.
+              </p>
+              <a
+                href="https://ravikant-185.github.io/Musicology/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-500 hover:underline"
+              >
+                Live Demo →
+              </a>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div
+            class="portfolio-item show bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+            data-category="javascript"
+          >
+            <img
+              src="image/Reelapp.png"
+              alt="Reel App Screenshot"
+              class="rounded-t-lg w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Reel-App</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                A social media-style web app for sharing short videos.
+              </p>
+              <a
+                href="https://ravikant-185.github.io/Reel-App/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-500 hover:underline"
+              >
+                Live Demo →
+              </a>
+            </div>
+          </div>
+
+          <!-- Example: React Project -->
+          <div
+            class="portfolio-item show bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+            data-category="react"
+          >
+            <img
+              src="image/Recipe.png"
+              alt="Recipe App Screenshot"
+              class="rounded-t-lg w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Recipe App</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                A recipe-finding app built in React.js with interactive search.
+              </p>
+              <a
+                href="https://ravikant-185.github.io/Recipe-App-React/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-500 hover:underline"
+              >
+                Live Demo →
+              </a>
+            </div>
+          </div>
+          <!-- ✅ Bootstrap Project -->
+          <div
+            class="portfolio-item show bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+            data-category="bootstrap"
+          >
+            <img
+              src="image/foodles.png"
+              alt="Bootstrap Project Screenshot"
+              class="rounded-t-lg w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Bootstrap Website</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                Responsive website built using Bootstrap framework. Demonstrates
+                grid layout and components.
+              </p>
+              <a
+                href="https://ravikant-185.github.io/Bootstrap/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-500 hover:underline"
+              >
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials">
-        <div class="container">
-            <h2>Testimonials</h2>
-            <div class="testimonial-slider">
-                <div class="testimonial">
-                    <p>"Ravikant is a talented frontend developer. Highly recommend!"</p>
-                    <h4>- John Doe</h4>
-                </div>
-                <div class="testimonial">
-                    <p>"Amazing UI/UX skills. Delivered our project on time."</p>
-                    <h4>- Jane Smith</h4>
-                </div>
-                <div class="testimonial">
-                    <p>"Very professional and creative developer. Loved working with him."</p>
-                    <h4>- Client XYZ</h4>
-                </div>
-            </div>
+    <section id="testimonials" class="py-16 px-6 bg-white dark:bg-gray-800">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-10">Testimonials</h2>
+        <div class="grid sm:grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg shadow text-center"
+          >
+            <p class="mb-4">
+              "Ravikant is a talented frontend developer. Highly recommend!"
+            </p>
+            <h4 class="font-semibold text-blue-500">- John Doe</h4>
+          </div>
+          <div
+            class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg shadow text-center"
+          >
+            <p class="mb-4">
+              "Amazing UI/UX skills. Delivered our project on time."
+            </p>
+            <h4 class="font-semibold text-blue-500">- Jane Smith</h4>
+          </div>
+          <div
+            class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg shadow text-center"
+          >
+            <p class="mb-4">
+              "Very professional and creative developer. Loved working with
+              him."
+            </p>
+            <h4 class="font-semibold text-blue-500">- Client XYZ</h4>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
+    <section id="contact" class="py-16 px-6 bg-gray-50 dark:bg-gray-900">
+      <div class="container mx-auto max-w-3xl space-y-12">
+        <h2 class="text-3xl font-bold text-center">Contact</h2>
 
-            <!-- Contact Form -->
-            <form action="https://formspree.io/f/your-form-id" method="POST" id="contact-form">
-                <div class="input-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                </div>
+        <!-- Contact Form -->
+        <form
+          action="https://formspree.io/f/your-form-id"
+          method="POST"
+          class="space-y-6 bg-white dark:bg-gray-800 p-6 rounded-lg shadow"
+        >
+          <div class="flex flex-col">
+            <label for="name" class="mb-2 font-semibold">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+              class="border border-gray-300 dark:border-gray-600 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
 
-                <div class="input-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
+          <div class="flex flex-col">
+            <label for="email" class="mb-2 font-semibold">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+              class="border border-gray-300 dark:border-gray-600 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
 
-                <div class="input-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
-                        required></textarea>
-                </div>
+          <div class="flex flex-col">
+            <label for="message" class="mb-2 font-semibold">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+              class="border border-gray-300 dark:border-gray-600 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            ></textarea>
+          </div>
 
-                <button type="submit">Send Message</button>
-            </form>
+          <button
+            type="submit"
+            class="bg-blue-500 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-600"
+          >
+            Send Message
+          </button>
+        </form>
 
-            <!-- Contact Info -->
-            <div class="contact-info">
-                <p><strong>Email:</strong> ravikant@example.com</p>
-                <p><strong>Phone:</strong> +91-1234567890</p>
-                <div class="social-icons">
-                    <a href="https://github.com/ravikant-185" target="_blank" aria-label="GitHub"><i
-                            class='bx bxl-github'></i></a>
-                    <a href="https://linkedin.com/in/your-linkedin" target="_blank" aria-label="LinkedIn"><i
-                            class='bx bxl-linkedin'></i></a>
-                    <a href="https://twitter.com/your-twitter" target="_blank" aria-label="Twitter"><i
-                            class='bx bxl-twitter'></i></a>
-                </div>
-            </div>
-
-            <!-- Google Map -->
-            <div class="map-placeholder">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.5078129328!2d77.06889937499999!3d28.527280299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce31d9a9d1c1d%3A0x2bf34bdf8f24d5a9!2sDelhi!5e0!3m2!1sen!2sin!4v1700000000000"
-                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
-                </iframe>
-            </div>
+        <!-- Contact Info -->
+        <div class="text-center space-y-2">
+          <p><strong>Email:</strong> ravikant@example.com</p>
+          <p><strong>Phone:</strong> +91-1234567890</p>
+          <div class="flex justify-center space-x-6 text-2xl mt-2">
+            <a
+              href="https://github.com/ravikant-185"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <i class="bx bxl-github"></i>
+            </a>
+            <a
+              href="https://linkedin.com/in/your-linkedin"
+              target="_blank"
+              aria-label="LinkedIn"
+            >
+              <i class="bx bxl-linkedin"></i>
+            </a>
+            <a
+              href="https://twitter.com/your-twitter"
+              target="_blank"
+              aria-label="Twitter"
+            >
+              <i class="bx bxl-twitter"></i>
+            </a>
+          </div>
         </div>
+
+        <!-- Google Map -->
+        <div class="mt-10 rounded-lg overflow-hidden shadow">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.5078129328!2d77.06889937499999!3d28.527280299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce31d9a9d1c1d%3A0x2bf34bdf8f24d5a9!2sDelhi!5e0!3m2!1sen!2sin!4v1700000000000"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 Ravikant Pandey. All rights reserved.</p>
+    <footer class="bg-gray-900 text-gray-200 text-center py-6">
+      <p>&copy; 2025 Ravikant Pandey. All rights reserved.</p>
     </footer>
+
     <!-- Scroll to Top Button -->
-    <button id="backToTop" title="Go to top">⬆</button>
-
-    <script src="script.js"></script>
-</body>
-
+    <button
+      id="backToTop"
+      title="Go to top"
+      class="fixed bottom-6 right-6 bg-blue-500 text-white p-3 rounded-full shadow hover:bg-blue-600"
+    >
+      ⬆
+    </button>
+    <script src="js/scripts.js"></script>
+  </body>
 </html>
